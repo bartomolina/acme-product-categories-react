@@ -21,7 +21,7 @@
   },
   "homepage": "https://github.com/bartomolina/acme-product-categories-react#readme",
   "dependencies": {
-    "axios": "^0.16.2",
+    "axios": "^1.15.0",
     "body-parser": "^1.18.1",
     "bootstrap": "^3.3.7",
     "express": "^4.15.4",
@@ -30,7 +30,7 @@
     "react": "^15.6.1",
     "react-dom": "^15.6.1",
     "react-router-dom": "^4.2.2",
-    "sequelize": "^4.8.4"
+    "sequelize": "^6.37.8"
   },
   "devDependencies": {
     "babel-core": "^6.26.0",
